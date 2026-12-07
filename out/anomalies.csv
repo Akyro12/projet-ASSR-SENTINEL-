@@ -1,0 +1,16 @@
+origine,source,ligne,champ,message
+inventaire,inventaire.csv,13,id,identifiant dupliqué : SRV01 (déjà défini ligne 6)
+inventaire,inventaire.csv,15,ip,adresse IPv4 invalide : 192.168.10.300
+inventaire,inventaire.csv,17,services,port 70000 hors de la plage 1-65535
+inventaire,inventaire.csv,19,nom,champ manquant ou vide
+inventaire,inventaire.csv,21,env,"environnement inconnu : prod (attendu : production, test)"
+supervision,scenarios.json,12,statut,statut inconnu : 'MAYBE' (attendu UP/DOWN/ERROR)
+supervision,scenarios.json,13,date,date invalide : 'pas-une-date' (format ISO attendu)
+supervision,scenarios.json,11,machine/port,résultat pour SRV99:22 absent de l'inventaire (ignoré)
+logs,auth.log,28,ligne malformée,horodatage absent ou invalide
+logs,auth.log,29,ligne malformée,adresse IP invalide : '999.1.1.1'
+logs,auth2.log,13,ligne malformée,type d'événement inconnu : BIZARRE
+logs,auth.log,3,ligne non reconnue,Nov 20 09:58:12 srv-web1 sshd[2001]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+logs,auth.log,9,ligne non reconnue,Nov 20 10:05:00 srv-web1 sshd[2106]: Connection closed by 203.0.113.45 port 40006 [preauth]
+logs,auth.log,27,ligne non reconnue,ceci n'est pas une ligne de journal
+logs,auth.log,30,ligne non reconnue,Nov 20 13:55:00 srv-web1 sshd[2603]: Received disconnect from 192.0.2.30 port 44003:11: disconnected by user

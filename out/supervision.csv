@@ -1,0 +1,11 @@
+date,machine_id,machine_nom,ip,env,service,port,statut,detail
+2026-11-20T09:00:00,SRV01,web1,192.168.10.11,production,ssh,22,UP,
+2026-11-20T10:00:00,SRV01,web1,192.168.10.11,production,http,80,UP,
+2026-11-20T10:00:00,SRV01,web1,192.168.10.11,production,https,443,UP,
+2026-11-20T10:00:00,SRV02,db1,192.168.10.12,production,ssh,22,UP,
+2026-11-20T10:00:00,SRV02,db1,192.168.10.12,production,postgresql,5432,DOWN,connexion refusée
+2026-11-20T10:00:00,SRV03,mail1,192.168.10.13,production,smtp,25,UP,
+2026-11-20T10:00:00,SRV03,mail1,192.168.10.13,production,imaps,993,ERROR,délai dépassé
+2026-11-20T10:00:00,TST01,web-test,192.168.20.11,test,ssh,22,UP,
+2026-11-20T10:00:00,TST01,web-test,192.168.20.11,test,http,8080,UP,
+,TST02,ci-runner,192.168.20.12,test,ssh,22,ERROR,aucun résultat dans le scénario

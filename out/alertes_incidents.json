@@ -1,0 +1,160 @@
+{
+  "genere_le": "2026-11-23T16:25:20",
+  "nb_alertes": 4,
+  "nb_incidents": 4,
+  "incidents_par_statut": {
+    "OPEN": 4,
+    "IN_PROGRESS": 0,
+    "RESOLVED": 0
+  },
+  "alertes_par_regle": {
+    "R1": 2,
+    "R2": 2
+  },
+  "alertes": [
+    {
+      "id": "R1-203.0.113.45-20261120T100001",
+      "regle": "R1",
+      "date": "2026-11-20T10:03:30",
+      "ip": "203.0.113.45",
+      "compte": null,
+      "gravite": "HIGH",
+      "description": "5 échecs depuis 203.0.113.45 entre 20/11/2026 10:00:01 et 10:03:30 (seuil 5 en 10 min) ; comptes visés : admin, root",
+      "evenements": [
+        "auth.log:4",
+        "auth.log:5",
+        "auth.log:7",
+        "auth.log:8",
+        "auth.log:6"
+      ]
+    },
+    {
+      "id": "R2-alice-192.0.2.10-20261120T120300",
+      "regle": "R2",
+      "date": "2026-11-20T12:03:00",
+      "ip": "192.0.2.10",
+      "compte": "alice",
+      "gravite": "CRITICAL",
+      "description": "connexion réussie de 'alice' depuis 192.0.2.10 le 20/11/2026 12:03:00 après 3 échecs en moins de 10 min (seuil 3)",
+      "evenements": [
+        "auth.log:16",
+        "auth.log:17",
+        "auth.log:18",
+        "auth.log:15"
+      ]
+    },
+    {
+      "id": "R1-203.0.113.99-20261120T140000",
+      "regle": "R1",
+      "date": "2026-11-20T14:02:00",
+      "ip": "203.0.113.99",
+      "compte": null,
+      "gravite": "HIGH",
+      "description": "5 échecs depuis 203.0.113.99 entre 20/11/2026 14:00:00 et 14:02:00 (seuil 5 en 10 min) ; comptes visés : admin, guest, oracle, postgres, test",
+      "evenements": [
+        "auth2.log:2",
+        "auth2.log:3",
+        "auth2.log:4",
+        "auth2.log:5",
+        "auth2.log:6"
+      ]
+    },
+    {
+      "id": "R2-svc_backup-192.0.2.40-20261120T150500",
+      "regle": "R2",
+      "date": "2026-11-20T15:05:00",
+      "ip": "192.0.2.40",
+      "compte": "svc_backup",
+      "gravite": "CRITICAL",
+      "description": "connexion réussie de 'svc_backup' depuis 192.0.2.40 le 20/11/2026 15:05:00 après 3 échecs en moins de 10 min (seuil 3)",
+      "evenements": [
+        "auth2.log:9",
+        "auth2.log:10",
+        "auth2.log:11",
+        "auth2.log:12"
+      ]
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC-0001",
+      "alerte_id": "R1-203.0.113.45-20261120T100001",
+      "regle": "R1",
+      "gravite": "HIGH",
+      "ip": "203.0.113.45",
+      "compte": null,
+      "titre": "5 échecs depuis 203.0.113.45 entre 20/11/2026 10:00:01 et 10:03:30 (seuil 5 en 10 min) ; comptes visés : admin, root",
+      "statut": "OPEN",
+      "cree_le": "2026-11-23T16:25:20",
+      "modifie_le": "2026-11-23T16:25:20",
+      "historique": [
+        {
+          "date": "2026-11-23T16:25:20",
+          "de": null,
+          "vers": "OPEN",
+          "commentaire": "création depuis l'alerte"
+        }
+      ]
+    },
+    {
+      "id": "INC-0002",
+      "alerte_id": "R2-alice-192.0.2.10-20261120T120300",
+      "regle": "R2",
+      "gravite": "CRITICAL",
+      "ip": "192.0.2.10",
+      "compte": "alice",
+      "titre": "connexion réussie de 'alice' depuis 192.0.2.10 le 20/11/2026 12:03:00 après 3 échecs en moins de 10 min (seuil 3)",
+      "statut": "OPEN",
+      "cree_le": "2026-11-23T16:25:20",
+      "modifie_le": "2026-11-23T16:25:20",
+      "historique": [
+        {
+          "date": "2026-11-23T16:25:20",
+          "de": null,
+          "vers": "OPEN",
+          "commentaire": "création depuis l'alerte"
+        }
+      ]
+    },
+    {
+      "id": "INC-0003",
+      "alerte_id": "R1-203.0.113.99-20261120T140000",
+      "regle": "R1",
+      "gravite": "HIGH",
+      "ip": "203.0.113.99",
+      "compte": null,
+      "titre": "5 échecs depuis 203.0.113.99 entre 20/11/2026 14:00:00 et 14:02:00 (seuil 5 en 10 min) ; comptes visés : admin, guest, oracle, postgres, test",
+      "statut": "OPEN",
+      "cree_le": "2026-11-23T16:25:20",
+      "modifie_le": "2026-11-23T16:25:20",
+      "historique": [
+        {
+          "date": "2026-11-23T16:25:20",
+          "de": null,
+          "vers": "OPEN",
+          "commentaire": "création depuis l'alerte"
+        }
+      ]
+    },
+    {
+      "id": "INC-0004",
+      "alerte_id": "R2-svc_backup-192.0.2.40-20261120T150500",
+      "regle": "R2",
+      "gravite": "CRITICAL",
+      "ip": "192.0.2.40",
+      "compte": "svc_backup",
+      "titre": "connexion réussie de 'svc_backup' depuis 192.0.2.40 le 20/11/2026 15:05:00 après 3 échecs en moins de 10 min (seuil 3)",
+      "statut": "OPEN",
+      "cree_le": "2026-11-23T16:25:20",
+      "modifie_le": "2026-11-23T16:25:20",
+      "historique": [
+        {
+          "date": "2026-11-23T16:25:20",
+          "de": null,
+          "vers": "OPEN",
+          "commentaire": "création depuis l'alerte"
+        }
+      ]
+    }
+  ]
+}

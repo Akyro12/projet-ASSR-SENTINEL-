@@ -1,0 +1,45 @@
+{
+  "_responsable": "Membre A — Inventaire et CLI (seuils R1/R2 : Membre C ; chemins incidents : Membre D)",
+  "_note": "Les chemins relatifs sont résolus par rapport au dossier de ce fichier.",
+
+  "chemins": {
+    "inventaire": "data/inventaire.csv",
+    "scenarios": "data/scenarios.json",
+    "logs": ["data/auth.log", "data/auth2.log", "data/vide.log"],
+    "incidents": "out/incidents.json",
+    "sortie": "out"
+  },
+
+  "regles": {
+    "R1": {
+      "actif": true,
+      "seuil_echecs": 5,
+      "fenetre_minutes": 10,
+      "gravite": "HIGH"
+    },
+    "R2": {
+      "actif": true,
+      "seuil_echecs": 3,
+      "fenetre_minutes": 10,
+      "gravite": "CRITICAL"
+    }
+  },
+
+  "supervision": {
+    "mode": "simulation",
+    "timeout_defaut": 2.0,
+    "cibles_autorisees": ["127.0.0.1"]
+  },
+
+  "logs": {
+    "annee_par_defaut": 2026
+  },
+
+  "incidents": {
+    "creation_auto": true
+  },
+
+  "rapports": {
+    "top_ip": 3
+  }
+}

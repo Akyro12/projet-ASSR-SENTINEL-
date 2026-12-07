@@ -1,0 +1,14 @@
+{
+  "_responsable": "Membre A — Inventaire et CLI (variante JSON de l'inventaire, données fictives)",
+  "machines": [
+    {"id": "SRV01", "nom": "web1", "ip": "192.168.10.11", "env": "production",
+     "services": [{"nom": "ssh", "port": 22, "delai": 2}, {"nom": "http", "port": 80, "delai": 3}, {"nom": "https", "port": 443, "delai": 3}]},
+    {"id": "SRV02", "nom": "db1", "ip": "192.168.10.12", "env": "production",
+     "services": [{"nom": "ssh", "port": 22}, {"nom": "postgresql", "port": 5432, "delai": 2}]},
+    {"id": "TST01", "nom": "web-test", "ip": "192.168.20.11", "env": "test",
+     "services": [{"nom": "ssh", "port": 22}, {"nom": "http", "port": 8080, "delai": 1.5}]},
+    {"id": "TST03", "nom": "sans-ip", "env": "test", "services": []},
+    {"id": "TST04", "nom": "port-texte", "ip": "192.168.20.14", "env": "test",
+     "services": [{"nom": "ssh", "port": "vingt-deux"}]}
+  ]
+}

@@ -1,0 +1,21 @@
+# Responsable : Membre A — Inventaire et CLI
+# Données FICTIVES (plages d'adresses de documentation / réseau privé de labo).
+# Format : services = nom:port[:delai] séparés par « ; ». Lignes « # » ignorées.
+# Les lignes marquées PIEGE doivent être rejetées avec une anomalie.
+id,nom,ip,env,services
+SRV01,web1,192.168.10.11,production,ssh:22:2;http:80:3;https:443:3
+SRV02,db1,192.168.10.12,production,ssh:22;postgresql:5432:2
+SRV03,mail1,192.168.10.13,production,smtp:25;imaps:993
+TST01,web-test,192.168.20.11,test,ssh:22;http:8080:1.5
+TST02,ci-runner,192.168.20.12,test,ssh:22
+PC01,poste-admin,192.168.30.21,production,
+# PIEGE : identifiant dupliqué (SRV01 existe déjà)
+SRV01,web1-bis,192.168.10.99,production,ssh:22
+# PIEGE : adresse IPv4 invalide
+SRV04,backup1,192.168.10.300,production,ssh:22
+# PIEGE : port hors plage
+SRV05,proxy1,192.168.10.15,production,http:70000
+# PIEGE : nom manquant
+SRV06,,192.168.10.16,test,ssh:22
+# PIEGE : environnement inconnu
+SRV07,dns1,192.168.10.17,prod,dns:53

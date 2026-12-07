@@ -1,0 +1,39 @@
+======================================================================
+ASSR Sentinel — résumé du 23/11/2026 16:25:20
+======================================================================
+[Inventaire] 6 machine(s) valide(s), 5 anomalie(s)
+[Supervision] 10 service(s) : UP 7 / DOWN 1 / ERROR 2 — disponibilité 70.0 %
+  Services indisponibles : 3
+   - SRV02 (db1, 192.168.10.12) postgresql:5432 -> DOWN (connexion refusée)
+   - SRV03 (mail1, 192.168.10.13) imaps:993 -> ERROR (délai dépassé)
+   - TST02 (ci-runner, 192.168.20.12) ssh:22 -> ERROR (aucun résultat dans le scénario)
+[Journaux SSH] 46 ligne(s) lue(s), 33 événement(s) (27 échec(s), 6 succès), 4 non reconnue(s), 3 malformée(s), 2 doublon(s) ignoré(s)
+  Top 3 IP (échecs) : 203.0.113.99 (6), 198.51.100.7 (5), 203.0.113.45 (5)
+[IP suspectes] 4
+   - 192.0.2.10 : règle(s) R2
+   - 192.0.2.40 : règle(s) R2
+   - 203.0.113.45 : règle(s) R1
+   - 203.0.113.99 : règle(s) R1
+[Alertes] 4 au total
+[Incidents ouverts] 4 (sur 4)
+   - INC-0001 [OPEN] HIGH R1 — 5 échecs depuis 203.0.113.45 entre 20/11/2026 10:00:01 et 10:03:30 (seuil 5 en 10 min) ; comptes visés : admin, root
+   - INC-0002 [OPEN] CRITICAL R2 — connexion réussie de 'alice' depuis 192.0.2.10 le 20/11/2026 12:03:00 après 3 échecs en moins de 10 min (seuil 3)
+   - INC-0003 [OPEN] HIGH R1 — 5 échecs depuis 203.0.113.99 entre 20/11/2026 14:00:00 et 14:02:00 (seuil 5 en 10 min) ; comptes visés : admin, guest, oracle, postgres, test
+   - INC-0004 [OPEN] CRITICAL R2 — connexion réussie de 'svc_backup' depuis 192.0.2.40 le 20/11/2026 15:05:00 après 3 échecs en moins de 10 min (seuil 3)
+[Anomalies détectées] 15
+   - inventaire inventaire.csv:13 [id] identifiant dupliqué : SRV01 (déjà défini ligne 6)
+   - inventaire inventaire.csv:15 [ip] adresse IPv4 invalide : 192.168.10.300
+   - inventaire inventaire.csv:17 [services] port 70000 hors de la plage 1-65535
+   - inventaire inventaire.csv:19 [nom] champ manquant ou vide
+   - inventaire inventaire.csv:21 [env] environnement inconnu : prod (attendu : production, test)
+   - supervision scenarios.json:12 [statut] statut inconnu : 'MAYBE' (attendu UP/DOWN/ERROR)
+   - supervision scenarios.json:13 [date] date invalide : 'pas-une-date' (format ISO attendu)
+   - supervision scenarios.json:11 [machine/port] résultat pour SRV99:22 absent de l'inventaire (ignoré)
+   - logs auth.log:28 [ligne malformée] horodatage absent ou invalide
+   - logs auth.log:29 [ligne malformée] adresse IP invalide : '999.1.1.1'
+   - logs auth2.log:13 [ligne malformée] type d'événement inconnu : BIZARRE
+   - logs auth.log:3 [ligne non reconnue] Nov 20 09:58:12 srv-web1 sshd[2001]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+   - logs auth.log:9 [ligne non reconnue] Nov 20 10:05:00 srv-web1 sshd[2106]: Connection closed by 203.0.113.45 port 40006 [preauth]
+   - logs auth.log:27 [ligne non reconnue] ceci n'est pas une ligne de journal
+   - logs auth.log:30 [ligne non reconnue] Nov 20 13:55:00 srv-web1 sshd[2603]: Received disconnect from 192.0.2.30 port 44003:11: disconnected by user
+======================================================================

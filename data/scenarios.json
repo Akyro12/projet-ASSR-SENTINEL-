@@ -1,0 +1,22 @@
+{
+  "_responsable": "Membre B — Supervision (scénario fictif, remplaçable sans changer le code)",
+  "resultats": [
+    {"date": "2026-11-20T09:00:00", "machine": "SRV01", "port": 22,   "statut": "UP"},
+    {"date": "2026-11-20T09:00:00", "machine": "SRV01", "port": 80,   "statut": "DOWN", "detail": "ancien résultat, remplacé par le suivant"},
+    {"date": "2026-11-20T10:00:00", "machine": "SRV01", "port": 80,   "statut": "UP"},
+    {"date": "2026-11-20T10:00:00", "machine": "SRV01", "port": 443,  "statut": "UP"},
+
+    {"date": "2026-11-20T10:00:00", "machine": "SRV02", "port": 22,   "statut": "UP"},
+    {"date": "2026-11-20T10:00:00", "machine": "SRV02", "port": 5432, "statut": "DOWN", "detail": "connexion refusée"},
+
+    {"date": "2026-11-20T10:00:00", "machine": "SRV03", "port": 25,   "statut": "UP"},
+    {"date": "2026-11-20T10:00:00", "machine": "SRV03", "port": 993,  "statut": "ERROR", "detail": "délai dépassé"},
+
+    {"date": "2026-11-20T10:00:00", "machine": "TST01", "port": 22,   "statut": "UP"},
+    {"date": "2026-11-20T10:00:00", "machine": "TST01", "port": 8080, "statut": "UP"},
+
+    {"date": "2026-11-20T10:00:00", "machine": "SRV99", "port": 22,   "statut": "UP", "detail": "PIEGE : machine absente de l'inventaire"},
+    {"date": "2026-11-20T10:00:00", "machine": "SRV01", "port": 22,   "statut": "MAYBE", "detail": "PIEGE : statut inconnu"},
+    {"date": "pas-une-date",        "machine": "SRV02", "port": 22,   "statut": "UP", "detail": "PIEGE : date invalide"}
+  ]
+}
